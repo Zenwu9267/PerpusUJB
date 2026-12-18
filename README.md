@@ -24,11 +24,3 @@ Password : admin
      <li> Jika menurut kalian file koneksi.php sudah sesuai dengan setingan yang kalian gunakan, Selanjutnya kalian bisa langsung masuk ke Aplikasi nya </li>
      <li> Semoga Bermanfaat </li>
 </ul>
-
-# Terima Kasih
-<ul>
-    <li> AdminLTE </li>
-    <li> PT. Pacifica Raya Technology </li>
-    <li> Stackoverflow </li>
-    <li> Google </li>
-</ul>
